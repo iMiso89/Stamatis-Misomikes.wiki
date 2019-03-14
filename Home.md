@@ -10,6 +10,7 @@ Background Information - I am a Greek-Australian, born in Rhodes, Greece
 Culture - Religion is Greek Orthodox 
 
 Education - I left South Sydney High School in 2007, completed Accounting at TAFE & Uni though University of Technology Sydney
+
 Languages - I am fluent in both English and Greek
 
 Hobbies and interests - Massive Football (Soccer) fan, which I play, coach & support Olympiakos (Greece) & Liverpool (England)
